@@ -1,16 +1,20 @@
-## Hi there 👋
+# Liyang Wanzheng Feed Machinery Co., Ltd.
 
-<!--
-**botaike-liyang/botaike-liyang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professional manufacturer of ring dies and roller shells for feed pellet mills.
 
-Here are some ideas to get you started:
+## What we do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Ring dies for pellet mills (round-hole working surface)
+- Roller shells (grooved surface)
+- Custom models, compression ratios and hole patterns on request
+
+## Why us
+
+- Own factory with full-process production
+- Autonomous and controllable manufacturing process
+- Long manufacturing experience, stable quality, reliable delivery
+
+## Contact
+
+- Email: 372878517@qq.com
+- Location: Liyang, Jiangsu, China
